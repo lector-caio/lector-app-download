@@ -10,5 +10,6 @@
 <script>
 // Troque lector-caio/lector-app-download por dono/nome do repositório no GitHub.
 const R='lector-caio/lector-app-download',B=`https://github.com/${R}/releases/latest/download/`;
-mac_arm.href=B+'Lector-arm64.dmg';mac_intel.href=B+'Lector-x64.dmg';win.href=B+'Lector-Setup.exe';
+const $=(i)=>document.getElementById(i);
+$('mac-arm').href=B+'Lector-arm64.dmg';$('mac-intel').href=B+'Lector-x64.dmg';$('win').href=B+'Lector-Setup.exe';
 </script></body></html>
