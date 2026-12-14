@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Baixar a Lector</title>
+<style>body{font-family:system-ui,sans-serif;background:#0b0b0c;color:#f3f3f4;display:grid;place-items:center;min-height:100vh;margin:0}main{max-width:520px;padding:32px}h1{font-size:28px}a.b{display:block;margin:12px 0;padding:14px 18px;border-radius:12px;background:#f26b1d;color:#fff;text-decoration:none;font-weight:600}a.c{background:#1c1c1f}p{color:#a1a1a8;line-height:1.5}</style></head>
+<body><main><h1>Lector no seu computador</h1>
+<p>Escolha a versão do seu computador. Depois de instalar, abra o app e cole a chave do time.</p>
+<a class="b" id="mac-arm" href="#">Mac (Apple Silicon: M1, M2, M3…)</a>
+<a class="b c" id="mac-intel" href="#">Mac (Intel)</a>
+<a class="b c" id="win" href="#">Windows</a>
+<p>No Mac, na primeira vez: clique com o botão direito no app → Abrir. No Windows: "Mais informações" → "Executar assim mesmo".</p></main>
+<script>
+// Troque lector-caio/lector-app-download por dono/nome do repositório no GitHub.
+const R='lector-caio/lector-app-download',B=`https://github.com/${R}/releases/latest/download/`;
+mac_arm.href=B+'Lector-arm64.dmg';mac_intel.href=B+'Lector-x64.dmg';win.href=B+'Lector-Setup.exe';
+</script></body></html>
